@@ -1,5 +1,5 @@
 
-*[EclipsePHP](https://www.eclipse.org/downloads/packages/release/helios/sr2/eclipse-php-developers)
+*[EclipsePHP](https://www.eclipse.org/downloads/packages/release/helios/sr2/eclipse-php-developers), 
 *[Xamp](https://www.apachefriends.org/index.html)
 
 Na začetku je potrebno obe zadevi uspešno namestiti na Vaš sistem.
