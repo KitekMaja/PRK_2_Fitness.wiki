@@ -1,6 +1,6 @@
 
-[EclipsePHP](https://www.eclipse.org/downloads/packages/release/helios/sr2/eclipse-php-developers)
-[Xamp](https://www.apachefriends.org/index.html)
+*[EclipsePHP](https://www.eclipse.org/downloads/packages/release/helios/sr2/eclipse-php-developers)
+*[Xamp](https://www.apachefriends.org/index.html)
 
 Na začetku je potrebno obe zadevi uspešno namestiti na Vaš sistem.
 V Eclipsu se odprete pogled GIT in klonirate projekt. Med kloniranjem je potrebno izbrati mapo ..\xampp\htdocs.
