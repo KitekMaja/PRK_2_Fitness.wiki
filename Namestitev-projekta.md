@@ -8,7 +8,7 @@ Po uspešnem kloniranju odprete PHP pogled Eclipsa in pod File/Import/Git/Projec
 
 V naslednjem koraku je potrebno pognati program xamp-control (kateri se nahaja v xamp mapi) in klik na gumba Start ob storitvah Apache in MySQL. V primeru, da se MySQl ne obarva zeleno poskusite pod Services poiskati storitev MySQL Server in ga ročno ustavite ter poskusite ponovno.
 
-V naslednjiem koraku odprete brskalnik in vpišete "localhost/phpmyadmin". V login strani napišete pod uporabniško ime "root", geslo pa pustite prazno. Nato na levi strani ustvarite novo bazo z imenom "baza", jo izberete in pod zavihkom Uvozi/Import izberete zadnjo verzijo datoteke baze, katera se nahaja v SQL mapi projekta. Lahko pa tudi odprtete dokument, kopirate celotno vsebino tega in prilepite v prazno polje pod zavihek SQL v phpMyAdmin ter klik na OK.
+V naslednjiem koraku odprete brskalnik in vpišete "localhost/phpmyadmin". V login strani napišete pod uporabniško ime "root", geslo pa pustite prazno. Nato na levi strani ustvarite novo bazo z imenom "baza", jo izberete in pod zavihkom Uvozi/Import izberete zadnjo verzijo datoteke baze ("baza.sql"), katera se nahaja v SQL mapi projekta. Lahko pa tudi odprtete dokument, kopirate celotno vsebino tega in prilepite v prazno polje pod zavihek SQL v phpMyAdmin ter klik na OK.
 
 Dostop do strani je na povezavi "localhost/.../[ime-datoteke-projekta]/domov.php".
 
